@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFIQ OFFICIAL - Produk Digital</title>
+    <style>
+        /* Reset dan Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .logo {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d, #6bcf7f, #4d96ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #a5b1c2;
+            margin-bottom: 20px;
+        }
+        
+        /* Product Sections */
+        .product-section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .product-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid;
+            border-image: linear-gradient(45deg, #ff6b6b, #ffd93d) 1;
+        }
+        
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .product-card {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 20px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .product-card:hover {
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .product-name {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #ffd93d;
+        }
+        
+        .product-price {
+            font-size: 1.1rem;
+            color: #6bcf7f;
+            font-weight: 600;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+        
+        .contact-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #ffd93d;
+        }
+        
+        .whatsapp-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #25D366, #128C7E);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin: 15px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6);
+        }
+        
+        .testimonial-link {
+            display: inline-block;
+            color: #4d96ff;
+            text-decoration: none;
+            margin-top: 10px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .testimonial-link:hover {
+            color: #6bcf7f;
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #a5b1c2;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .product-section {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">AFIQ OFFICIAL</h1>
+            <p class="tagline">Solusi Digital Terbaik untuk Kebutuhan Anda</p>
+        </header>
+        
+        <!-- SEWA BOTZ PUSHKONTAK -->
+        <section class="product-section">
+            <h2 class="section-title">SEWA BOTZ PUSHKONTAK</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-name">1 Jam</div>
+                    <div class="product-price">Rp 2.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">2 Jam</div>
+                    <div class="product-price">Rp 3.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">3 Jam</div>
+                    <div class="product-price">Rp 4.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">1 Hari</div>
+                    <div class="product-price">Rp 5.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">2 Hari</div>
+                    <div class="product-price">Rp 7.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">5 Hari</div>
+                    <div class="product-price">Rp 10.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">1 Minggu + 3 Hari</div>
+                    <div class="product-price">Rp 15.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">2 Minggu + 3 Hari</div>
+                    <div class="product-price">Rp 20.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">3 Minggu</div>
+                    <div class="product-price">Rp 25.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">1 Bulan Full</div>
+                    <div class="product-price">Rp 30.000</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- BOTZ BUG -->
+        <section class="product-section">
+            <h2 class="section-title">BOTZ BUG</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-name">1 Minggu</div>
+                    <div class="product-price">Rp 10.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">1 Bulan</div>
+                    <div class="product-price">Rp 20.000</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- MURBUG BY AFIQ -->
+        <section class="product-section">
+            <h2 class="section-title">MURBUG BY AFIQ</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-name">1 Minggu</div>
+                    <div class="product-price">Rp 10.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">3 Minggu</div>
+                    <div class="product-price">Rp 15.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">1 Bulan</div>
+                    <div class="product-price">Rp 20.000</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- JASA BUG -->
+        <section class="product-section">
+            <h2 class="section-title">JASA BUG</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-name">LOW (Per Nomor)</div>
+                    <div class="product-price">Rp 3.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">MEDIUM (Per Nomor)</div>
+                    <div class="product-price">Rp 5.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">HIGH (Per Nomor)</div>
+                    <div class="product-price">Rp 7.000</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- NOKOS -->
+        <section class="product-section">
+            <h2 class="section-title">NOKOS</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-name">NOKOS INDO (Per Nomor)</div>
+                    <div class="product-price">Rp 7.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">NOKOS LUAR (Close Dulu)</div>
+                    <div class="product-price">-</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">MURID NOKOS</div>
+                    <div class="product-price">Rp 10.000</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- PANEL PTERODACTYL -->
+        <section class="product-section">
+            <h2 class="section-title">PANEL PTERODACTYL</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-name">1GB</div>
+                    <div class="product-price">Rp 1.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">2GB</div>
+                    <div class="product-price">Rp 2.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">3GB</div>
+                    <div class="product-price">Rp 3.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">4GB</div>
+                    <div class="product-price">Rp 4.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">5GB</div>
+                    <div class="product-price">Rp 5.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">6GB</div>
+                    <div class="product-price">Rp 6.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">7GB</div>
+                    <div class="product-price">Rp 7.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">8GB</div>
+                    <div class="product-price">Rp 8.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">9GB</div>
+                    <div class="product-price">Rp 9.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">10GB</div>
+                    <div class="product-price">Rp 10.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">Unlimited</div>
+                    <div class="product-price">Rp 12.000</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- LAYANAN LAINNYA -->
+        <section class="product-section">
+            <h2 class="section-title">LAYANAN LAINNYA</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-name">RESELLER PANEL</div>
+                    <div class="product-price">Rp 15.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">ADMIN PANEL</div>
+                    <div class="product-price">Rp 20.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">PT PANEL</div>
+                    <div class="product-price">Rp 30.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">OWN PANEL</div>
+                    <div class="product-price">Rp 40.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">TK PANEL</div>
+                    <div class="product-price">Rp 60.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">JASA RENAME SC (Separuh)</div>
+                    <div class="product-price">Rp 10.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">FUL RENAME</div>
+                    <div class="product-price">Rp 15.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">SC PUSH VIP</div>
+                    <div class="product-price">Rp 15.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">SC PUSH VIP ANTIKENON 90%</div>
+                    <div class="product-price">Rp 35.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">SC BUG VIP</div>
+                    <div class="product-price">Rp 15.000 - 60.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">SC MD FITUR 1000+++</div>
+                    <div class="product-price">Rp 10.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">SC MD FITUR 2.000+++</div>
+                    <div class="product-price">Rp 20.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">SC MD FITUR 3.000+++</div>
+                    <div class="product-price">Rp 30.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">MURID SUNTIK SOSMED</div>
+                    <div class="product-price">Rp 15.000</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-name">MURID RENAME</div>
+                    <div class="product-price">Rp 20.000</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <h2 class="contact-title">Pesan Sekarang!</h2>
+            <p>Setiap produk arahkan ke nomor saya:</p>
+            <a href="https://wa.me/6285169405935" class="whatsapp-btn">Hubungi via WhatsApp</a>
+            <p>Saluran Testimoni:</p>
+            <a href="https://whatsapp.com/channel/0029Vas8fgL9Gv7Q92AMB22a" class="testimonial-link" target="_blank">Lihat Testimoni Pelanggan</a>
+        </section>
+        
+        <footer>
+            <p>&copy; 2023 AFIQ OFFICIAL - All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scroll untuk anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animasi saat scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Terapkan animasi ke semua section
+        document.querySelectorAll('.product-section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
